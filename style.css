@@ -342,6 +342,43 @@ body{
 
 }
 
+
+.loading{
+
+    display:none;
+
+    text-align:center;
+
+    font-size:20px;
+
+    margin:20px 0;
+
+}
+
+.error{
+
+    display:none;
+
+    text-align:center;
+
+    background:#ff4d4d;
+
+    color:white;
+
+    padding:15px;
+
+    border-radius:10px;
+
+    margin-bottom:20px;
+
+}
+
+
+
+
+
+
+
 /* Responsive */
 
 @media(max-width:768px){
