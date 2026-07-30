@@ -14,7 +14,7 @@ A modern, responsive web application that allows users to search for GitHub prof
 
 ## 📸 Preview
 
-![Dev Detective](images/screenshot.png)
+![Dev Detective](image/screenshot.png)
 
 
 ✨ Features
