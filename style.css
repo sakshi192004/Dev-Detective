@@ -496,3 +496,57 @@ body{
     flex-wrap:wrap;
 
 }
+
+
+
+@media (max-width: 480px) {
+
+    .title {
+        font-size: 2.3rem;
+    }
+
+    .subtitle {
+        font-size: 15px;
+    }
+
+    .search-container {
+        padding: 15px;
+    }
+
+    .mode-btn {
+        font-size: 15px;
+        padding: 12px;
+    }
+
+    .search-input {
+        font-size: 15px;
+        padding: 13px;
+    }
+
+    .search-btn {
+        font-size: 15px;
+        padding: 13px;
+    }
+
+    .battle-card {
+        padding: 18px;
+    }
+
+    .battle-card img {
+        width: 80px;
+        height: 80px;
+    }
+
+    .battle-card h2 {
+        font-size: 20px;
+    }
+
+    .battle-card p {
+        font-size: 14px;
+    }
+
+    .result-tag {
+        width: 100%;
+        text-align: center;
+    }
+}
