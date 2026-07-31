@@ -10,7 +10,7 @@ A modern, responsive web application that allows users to search for GitHub prof
 
 📂 GitHub Repository: https://github.com/sakshi192004/Dev-Detective
 
-
+🔗 Demo Video:https://drive.google.com/file/d/1UHUUyU3U_Sy-pf6tpdipaRK0kyA591rx/view?usp=drive_link
 
 ## 📸 Preview
 
