@@ -2,210 +2,254 @@
 <html lang="en">
 
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <title>Dev Detective</title>
-  <link rel="stylesheet" href="style.css">
+    <title>Dev Detective</title>
 
-  <!-- Google Font -->
-    <link rel="preconnect"
-          href="https://fonts.googleapis.com">
+    <link rel="stylesheet" href="style.css">
 
-    <link rel="preconnect"
-          href="https://fonts.gstatic.com"
-          crossorigin>
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
-          rel="stylesheet">
+        rel="stylesheet">
 
     <!-- Font Awesome -->
     <link rel="stylesheet"
-          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
-
-    
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
 </head>
 
 <body>
-  <main class="container">
 
-    <!-- ================= Heading ================= -->
+    <main class="container">
 
-    <header>
+        <!-- ================= Header ================= -->
 
-      <h1 class="title">
-        Dev Detective
-      </h1>
+        <header>
 
-      <p class="subtitle">
-        Search GitHub users and explore their latest repositories.
-      </p>
+            <h1 class="title">Dev Detective</h1>
 
-    </header>
+            <p class="subtitle">
+                Search GitHub users and explore their latest repositories.
+            </p>
 
-    <!-- ================= Search ================= -->
+        </header>
 
-    <section class="search-container">
+        <!-- ================= Search Section ================= -->
 
-      <input type="text" class="search-input" id="searchInput" placeholder="Enter GitHub Username">
+        <section class="search-container">
 
-      <button class="search-btn" id="searchBtn">
+            <!-- Mode Switch -->
 
-        <i class="fa-solid fa-magnifying-glass"></i>
+            <div class="mode-switch">
 
-        Search
+                <button class="mode-btn active" id="singleMode">
+                    <i class="fa-solid fa-user"></i>
+                    Single Search
+                </button>
 
-      </button>
-
-    </section>
-
-    <!-- ================= Loading ================= -->
-
-    <div class="loading" id="loading">
-
-      <i class="fa-solid fa-spinner fa-spin"></i>
-
-      Loading...
-
-    </div>
-
-    <!-- ================= Error ================= -->
-
-    <div class="error" id="error">
-
-      <i class="fa-solid fa-circle-exclamation"></i>
-
-      User Not Found
-
-    </div>
-
-    <!-- ================= Profile Card ================= -->
-
-    <section class="profile-card" id="profileCard">
-
-      <!-- Avatar -->
-
-      <div class="avatar-container">
-    <div class="avatar-ring">
-        <img
-            id="avatar"
-            class="avatar"
-            src="/image/octocat.png"
-            alt="GitHub Avatar">
-    </div>
-</div>
-      <!-- Profile Details -->
-
-      <div class="profile-info">
-
-        <div class="top-info">
-
-          <h2 class="name" id="name">
-
-            GitHub User
-
-          </h2>
-
-        </div>
-
-        <p class="bio" id="bio">
-
-          User bio will appear here.
-
-        </p>
-
-        <!-- Stats -->
-
-        <div class="user-details">
-
-          <div class="detail">
-
-            <i class="fa-regular fa-calendar"></i>
-
-            <div>
-
-              <small>Joined</small>
-
-              <span id="joinDate">--</span>
+                <button class="mode-btn" id="battleMode">
+                    <i class="fa-solid fa-users"></i>
+                    Battle Mode
+                </button>
 
             </div>
 
-          </div>
+            <!-- Search Inputs -->
 
-          <div class="detail">
+            <div class="search-box">
 
-            <i class="fa-solid fa-users"></i>
+                <input
+                    type="text"
+                    class="search-input"
+                    id="searchInput"
+                    placeholder="Enter First GitHub Username">
 
-            <div>
+                <input
+                    type="text"
+                    class="search-input"
+                    id="searchInput2"
+                    placeholder="Enter Second GitHub Username"
+                    style="display: none;">
 
-              <small>Followers</small>
+                <button class="search-btn" id="searchBtn">
 
-              <span id="followers">--</span>
+                    <i class="fa-solid fa-magnifying-glass"></i>
+
+                    Search
+
+                </button>
 
             </div>
 
-          </div>
+        </section>
 
-          <div class="detail">
+        <!-- ================= Loading ================= -->
 
-            <i class="fa-solid fa-location-dot"></i>
+        <div class="loading" id="loading">
 
-            <div>
+            <i class="fa-solid fa-spinner fa-spin"></i>
 
-              <small>Location</small>
+            Loading...
 
-              <span id="location">--</span>
+        </div>
+
+        <!-- ================= Error ================= -->
+
+        <div class="error" id="error">
+
+            <i class="fa-solid fa-circle-exclamation"></i>
+
+            User Not Found
+
+        </div>
+
+        <!-- ================= Profile Card ================= -->
+
+        <section class="profile-card" id="profileCard">
+
+            <!-- Avatar -->
+
+            <div class="avatar-container">
+
+                <div class="avatar-ring">
+
+                    <img
+                        src="image/octocat.png"
+                        alt="GitHub Avatar"
+                        id="avatar"
+                        class="avatar">
+
+                </div>
 
             </div>
 
-          </div>
+            <!-- Profile Info -->
 
-        </div>
+            <div class="profile-info">
 
-        <!-- Extra Info -->
+                <div class="top-info">
 
-        <div class="links">
+                    <h2 class="name" id="name">
 
-          <a href="#" target="_blank" id="portfolio" class="portfolio">
+                        GitHub User
 
-            <i class="fa-solid fa-link"></i>
+                    </h2>
 
-            Portfolio
+                </div>
 
-          </a>
+                <p class="bio" id="bio">
 
-        </div>
+                    User bio will appear here.
 
-      </div>
+                </p>
 
-    </section>
+                <!-- User Details -->
 
-    <!-- ================= Repository ================= -->
+                <div class="user-details">
 
-    <section class="repo-container">
+                    <div class="detail">
 
-      <div class="repo-heading">
+                        <i class="fa-regular fa-calendar"></i>
 
-        <i class="fa-solid fa-folder-open"></i>
+                        <div>
 
-        <h2>
+                            <small>Joined</small>
 
-          Latest Repositories
+                            <span id="joinDate">--</span>
 
-        </h2>
+                        </div>
 
-      </div>
+                    </div>
 
-      <ul class="repo-list" id="repoList">
+                    <div class="detail">
 
-      </ul>
+                        <i class="fa-solid fa-users"></i>
 
-    </section>
+                        <div>
 
-  </main>
+                            <small>Followers</small>
 
+                            <span id="followers">--</span>
 
-  <script src="script.js"></script>
+                        </div>
+
+                    </div>
+
+                    <div class="detail">
+
+                        <i class="fa-solid fa-location-dot"></i>
+
+                        <div>
+
+                            <small>Location</small>
+
+                            <span id="location">--</span>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- Portfolio -->
+
+                <div class="links">
+
+                    <a
+                        href="#"
+                        target="_blank"
+                        id="portfolio"
+                        class="portfolio">
+
+                        <i class="fa-solid fa-link"></i>
+
+                        Portfolio
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- ================= Latest Repositories ================= -->
+
+        <section class="repo-container">
+
+            <div class="repo-heading">
+
+                <i class="fa-solid fa-folder-open"></i>
+
+                <h2>Latest Repositories</h2>
+
+            </div>
+
+            <ul class="repo-list" id="repoList">
+
+            </ul>
+
+        </section>
+
+        <!-- ================= Battle Result ================= -->
+
+        <section class="battle-section">
+
+            <div class="battle-result" id="battleResult">
+
+                <!-- Battle Result Will Appear Here -->
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+
 </body>
 
 </html>
